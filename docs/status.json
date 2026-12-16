@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15T21:48:41.665174+00:00",
-  "source_items": 86,
-  "output_items": 84,
+  "generated_at": "2026-12-16T09:52:18.132471+00:00",
+  "source_items": 89,
+  "output_items": 87,
   "excluded_items": [
     {
       "id": "56822796026121",
@@ -12,5 +12,5 @@
       "title": "Přednostní vychystání objednávky"
     }
   ],
-  "source_sha256": "e5e41012f8c3a71b83e7ce2cb8f36043196bfe0fd2775ebcfecc2d3ef0ff5fa5"
+  "source_sha256": "40403ee1b2dfa391866029877824e176d5922eb285e1f5582afc9a6f97281996"
 }
