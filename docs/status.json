@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:59:33.558315+00:00",
+  "generated_at": "2026-12-19T19:52:32.568079+00:00",
   "source_items": 100,
   "output_items": 98,
   "excluded_items": [
@@ -12,5 +12,5 @@
       "title": "Přednostní vychystání objednávky"
     }
   ],
-  "source_sha256": "f47c9c5391cee6710fb5ee3dd1e2341ab61f1f6b6d57368f1b09e4332a012a94"
+  "source_sha256": "0cf0056e0e98e2b9e904244d1e58ca5b3e79312aeff2ad4c581128e671e835ad"
 }
